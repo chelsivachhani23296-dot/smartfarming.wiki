@@ -38,7 +38,7 @@ It aims to improve productivity and sustainability in agriculture.
 
 ## 👩‍💻 Contributors
 - Chelsi Vachhani  
-- Team Smart Farming Assistant  
+- Team Smart AgriNova 
 
 ---
 
